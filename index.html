@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FollowUpSaathi — WhatsApp Enquiry Follow-Up Tool | AI 10X Business</title>
+<meta name="description" content="Hindi-first WhatsApp enquiry follow-up tool for coaching, clinic, salon, contractor and small business. Day 1, 3, 7 follow-up reminders, ready Hindi messages, one-tap WhatsApp, quote and backup. No backend, data stays in your browser.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#07111f;color:#eef6ff}
+a{color:#37e0a0}button,input,select,textarea{font:inherit}
+.top{position:sticky;top:0;z-index:5;background:rgba(7,17,31,.94);backdrop-filter:blur(10px);border-bottom:1px solid #1c3552;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-size:24px;font-weight:900;letter-spacing:.2px}.logo span{color:#25d366}.tag{font-size:12px;color:#9fb8d8}
+.badge{background:linear-gradient(90deg,#00c2ff,#d946ef);color:white;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap}
+.wrap{max-width:1180px;margin:auto;padding:18px}
+.hero{background:linear-gradient(135deg,#0b2a4a,#102f2b 55%,#2a1245);border:1px solid #24507e;border-radius:24px;padding:26px;box-shadow:0 20px 50px #0008}
+.hero h1{margin:0 0 8px;font-size:clamp(28px,5vw,46px);line-height:1.08}.hero p{color:#c7dcf5;max-width:760px;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.stat{background:#0d2138;border:1px solid #1e3d63;border-radius:18px;padding:16px}.stat b{font-size:30px;display:block}.stat small{color:#9fb8d8}
+.grid{display:grid;grid-template-columns:380px 1fr;gap:16px;align-items:start}
+.card{background:#0b1e33;border:1px solid #1e3d63;border-radius:20px;padding:18px;margin-bottom:16px}
+.card h2{margin:0 0 6px;font-size:20px}.muted{color:#9fb8d8;font-size:14px;line-height:1.55}
+label{display:block;font-size:13px;color:#b9d2ef;margin:12px 0 5px;font-weight:700}
+input,select,textarea{width:100%;background:#07182b;color:#fff;border:1px solid #28507e;border-radius:12px;padding:12px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#25d366;box-shadow:0 0 0 3px #25d36633}
+.btn{border:0;border-radius:13px;padding:13px 16px;font-weight:900;cursor:pointer;background:#25d366;color:#04240f;width:100%;margin-top:14px}
+.btn2{background:#12365e;color:#eaf4ff;border:1px solid #2b5d94}.btn3{background:linear-gradient(90deg,#00c2ff,#d946ef);color:#fff}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.toolbar{display:grid;grid-template-columns:1fr 170px 170px;gap:10px;margin-bottom:12px}
+.lead{background:#081a2e;border:1px solid #214a75;border-radius:18px;padding:16px;margin-bottom:12px}
+.leadhead{display:flex;justify-content:space-between;gap:10px;align-items:start}.name{font-size:19px;font-weight:900}
+.pill{font-size:11px;font-weight:900;padding:5px 9px;border-radius:999px;background:#12365e;color:#bfe3ff;white-space:nowrap}
+.pill.today{background:#25d366;color:#04240f}.pill.late{background:#ff5470;color:#fff}.pill.done{background:#334155;color:#cbd5e1}
+.meta{color:#a9c3e2;font-size:14px;line-height:1.6;margin:7px 0}
+.msg{background:#06281a;border:1px solid #14532d;border-radius:14px;padding:12px;color:#d9ffe8;line-height:1.55;font-size:14px;white-space:pre-wrap}
+.actions{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:11px}
+.actions button,.actions a{border:0;border-radius:11px;padding:10px 6px;text-align:center;text-decoration:none;font-weight:850;font-size:13px;cursor:pointer}
+.wa{background:#25d366;color:#04240f}.copy{background:#12365e;color:#fff}.next{background:#0ea5e9;color:#fff}.del{background:#3b1220;color:#ffb3c2}
+.empty{text-align:center;padding:34px 14px;color:#9fb8d8;border:1px dashed #2b5d94;border-radius:18px}
+.notice{background:#2a2107;border:1px solid #a16207;color:#fde68a;border-radius:14px;padding:12px;line-height:1.55;font-size:14px}
+.template{border-top:1px solid #1e3d63;padding:12px 0}.template:first-of-type{border-top:0}
+footer{color:#7f9abd;text-align:center;padding:24px;font-size:13px;line-height:1.6}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.toolbar{grid-template-columns:1fr}.actions{grid-template-columns:repeat(2,1fr)}.badge{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div><div class="logo">FollowUp<span>Saathi</span></div><div class="tag">WhatsApp enquiry follow-up • Hindi-first • AI 10X Business</div></div>
+  <div class="badge">DEMO • 5 Enquiry Free</div>
+</header>
+
+<main class="wrap">
+<section class="hero">
+  <h1>Enquiry aayi, follow-up bhool gaye?<br>Ab customer haath se nahi jayega.</h1>
+  <p>Coaching, clinic, salon, contractor aur chhoti dukaan ke liye simple tool. Enquiry daalo, tool Day 1, Day 3 aur Day 7 par yaad dilayega. Ready Hindi message milega, ek tap me WhatsApp khulega. <b>Message aap khud bhejenge</b> — auto-send nahi hota, isliye number safe rehta hai.</p>
+  <div class="notice">🔒 No backend: aapka data isi browser/phone me rehta hai. Hamare server par kuch nahi jata. Backup export karke apne paas surakshit rakhein.</div>
+</section>
+
+<section class="stats">
+  <div class="stat"><b id="stTotal">0</b><small>Total enquiry</small></div>
+  <div class="stat"><b id="stToday">0</b><small>Aaj follow-up</small></div>
+  <div class="stat"><b id="stLate">0</b><small>Miss ho gaya</small></div>
+  <div class="stat"><b id="stWon">0</b><small>Customer ban gaya</small></div>
+</section>
+
+<div class="grid">
+<div>
+  <section class="card">
+    <h2>➕ Nayi Enquiry Daalo</h2>
+    <p class="muted">Demo me 5 enquiry free. Full version me unlimited enquiry, saare templates aur book bundle milega.</p>
+    <form id="addForm">
+      <label>Customer ka naam *</label><input id="fName" required placeholder="Jaise: Rahul Sharma">
+      <label>WhatsApp number *</label><input id="fPhone" required inputmode="tel" placeholder="9876543210">
+      <label>Kya chahiye?</label><input id="fNeed" placeholder="Jaise: Class 10 Maths admission">
+      <label>Business type</label>
+      <select id="fType"><option>Coaching / Tuition</option><option>Clinic</option><option>Salon</option><option>Contractor / Quote</option><option>Dukaan / Shop</option><option>Other</option></select>
+      <label>Quote / Price (₹, optional)</label><input id="fQuote" type="number" min="0" placeholder="5000">
+      <label>Note</label><textarea id="fNote" rows="2" placeholder="Jaise: Shaam ko call karna hai"></textarea>
+      <button class="btn" type="submit">Enquiry Save Karo</button>
+    </form>
+    <button class="btn btn2" id="sampleBtn" type="button">Sample Enquiry Dekho</button>
+    <p class="muted" id="limitNote"></p>
+  </section>
+
+  <section class="card">
+    <h2>💰 Quote Calculator</h2>
+    <p class="muted">Price daalo, discount ke baad final amount aur WhatsApp quote message taiyaar.</p>
+    <label>Asli price (₹)</label><input id="qPrice" type="number" value="5000">
+    <label>Discount (%)</label><input id="qDisc" type="number" value="10">
+    <label>Advance (%)</label><input id="qAdv" type="number" value="50">
+    <div class="msg" id="quoteOut" style="margin-top:12px"></div>
+    <button class="btn btn2" id="copyQuote" type="button">Quote Message Copy Karo</button>
+  </section>
+
+  <section class="card">
+    <h2>💾 Backup</h2>
+    <p class="muted">Phone badlo ya browser clear ho jaye to data ja sakta hai. Hafte me ek baar backup file download karke rakho.</p>
+    <div class="row">
+      <button class="btn btn2" id="exportBtn" type="button">Backup Download</button>
+      <button class="btn btn2" id="importBtn" type="button">Backup Wapas Lao</button>
+    </div>
+    <input type="file" id="importFile" accept=".json" hidden>
+  </section>
+
+  <section class="card">
+    <h2>🔓 Full Version</h2>
+    <p class="muted"><b>₹499 one-time</b> — unlimited enquiry, 30 ready Hindi templates, quote, backup.<br><b>₹999 bundle</b> — tool + <i>Enquiry Se Customer Tak</i> book.<br>Monthly charge nahi. Auto-send ka jhootha vaada nahi.</p>
+    <button class="btn btn3" id="unlockBtn" type="button">Full Version Chahiye</button>
+  </section>
+</div>
+
+<div>
+  <section class="card">
+    <h2>📋 Aaj Ka Follow-Up</h2>
+    <p class="muted">Day 1 = pehla yaad-dilana, Day 3 = dusra, Day 7 = aakhri soft message. “Ho gaya” dabane par agla follow-up set ho jayega.</p>
+    <div class="toolbar">
+      <input id="search" placeholder="🔎 Naam, number ya kaam search karo">
+      <select id="filter"><option value="all">Sab dikhao</option><option value="today">Aaj ka follow-up</option><option value="late">Miss ho gaya</option><option value="open">Chal raha hai</option><option value="won">Customer ban gaya</option><option value="lost">Nahi hua</option></select>
+      <select id="sort"><option value="due">Follow-up date se</option><option value="new">Naya pehle</option><option value="name">Naam se</option></select>
+    </div>
+    <div id="list"></div>
+  </section>
+
+  <section class="card">
+    <h2>✉️ Ready Hindi Templates</h2>
+    <p class="muted">Copy karke WhatsApp me paste karo. Naam aur kaam apne hisaab se badal lo.</p>
+    <div id="templates"></div>
+  </section>
+</div>
+</div>
+</main>
+<footer>FollowUpSaathi by AI 10X Business • Data browser me rehta hai • WhatsApp message aap khud bhejte hain, tool auto-send nahi karta<br>Demo limit: 5 enquiry • Full: ₹499 one-time • Book bundle: ₹999</footer>
+
+<script>
+const KEY='followupsaathi_v1', DEMO_LIMIT=5;
+let leads=JSON.parse(localStorage.getItem(KEY)||'[]');
+const $=id=>document.getElementById(id);
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const fmt=d=>new Date(d).toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function save(){localStorage.setItem(KEY,JSON.stringify(leads));render()}
+function dueInfo(l){
+  if(l.status!=='open')return{label:l.status==='won'?'Customer ban gaya':'Band',cls:'done',due:null};
+  const due=new Date(l.nextDue);due.setHours(0,0,0,0);
+  const diff=Math.round((due-today())/86400000);
+  if(diff<0)return{label:'Miss ho gaya • '+fmt(due),cls:'late',due,diff};
+  if(diff===0)return{label:'Aaj Day '+l.stage+' follow-up',cls:'today',due,diff};
+  return{label:'Day '+l.stage+' • '+fmt(due),cls:'',due,diff};
+}
+function messageFor(l){
+  const first=(l.name||'').split(' ')[0];
+  const need=l.need?` ${l.need} ke baare me`:'';
+  const quote=l.quote?`\nPrice: ₹${Number(l.quote).toLocaleString('en-IN')}`:'';
+  if(l.stage===1)return `Hi ${first} ji, kal aapne${need} enquiry ki thi. Koi sawal ho to bataiye, main poori jaankari de deta hoon.${quote}\n— Dhanyavaad`;
+  if(l.stage===3)return `Hi ${first} ji, bas yaad dila raha tha${need}. Agar aap chahein to main aapke liye seat/slot rok deta hoon. Koi dikkat ho to bataiye, hum aasan tareeka nikalenge.${quote}`;
+  return `Hi ${first} ji, aakhri baar pooch raha hoon${need}. Agar abhi nahi chahiye to koi baat nahi, jab zaroorat ho tab message kar dijiyega. Aapka samay dene ke liye dhanyavaad.`;
+}
+function render(){
+  const infos=leads.map(l=>({l,i:dueInfo(l)}));
+  $('stTotal').textContent=leads.length;
+  $('stToday').textContent=infos.filter(x=>x.i.diff===0).length;
+  $('stLate').textContent=infos.filter(x=>x.i.diff<0).length;
+  $('stWon').textContent=leads.filter(l=>l.status==='won').length;
+  $('limitNote').textContent=`Demo: ${leads.length}/${DEMO_LIMIT} enquiry use hui.`;
+  const q=$('search').value.toLowerCase(), f=$('filter').value, s=$('sort').value;
+  let rows=infos.filter(({l,i})=>{
+    const hay=(l.name+' '+l.phone+' '+l.need+' '+l.type).toLowerCase();
+    if(q&&!hay.includes(q))return false;
+    if(f==='today')return i.diff===0;
+    if(f==='late')return i.diff<0;
+    if(f==='open')return l.status==='open';
+    if(f==='won')return l.status==='won';
+    if(f==='lost')return l.status==='lost';
+    return true;
+  });
+  rows.sort((a,b)=>s==='name'?a.l.name.localeCompare(b.l.name):s==='new'?b.l.created-a.l.created:(a.i.due||9e15)-(b.i.due||9e15));
+  $('list').innerHTML=rows.length?rows.map(({l,i})=>{
+    const msg=messageFor(l), phone=('91'+String(l.phone).replace(/\D/g,'').slice(-10));
+    return `<article class="lead">
+      <div class="leadhead"><div><div class="name">${esc(l.name)}</div><div class="meta">📱 ${esc(l.phone)} • ${esc(l.type)}<br>🎯 ${esc(l.need||'Enquiry')}${l.quote?' • ₹'+Number(l.quote).toLocaleString('en-IN'):''}${l.note?'<br>📝 '+esc(l.note):''}</div></div><span class="pill ${i.cls}">${i.label}</span></div>
+      <div class="msg">${esc(msg)}</div>
+      <div class="actions">
+        <a class="wa" target="_blank" rel="noopener" href="https://wa.me/${phone}?text=${encodeURIComponent(msg)}">WhatsApp Bhejo</a>
+        <button class="copy" onclick="copyText(${l.id})">Message Copy</button>
+        <button class="next" onclick="advance(${l.id})">Ho Gaya ✓</button>
+        <button class="del" onclick="removeLead(${l.id})">Delete</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button class="btn btn2" style="margin:0" onclick="setStatus(${l.id},'won')">🎉 Customer Ban Gaya</button>
+        <button class="btn btn2" style="margin:0" onclick="setStatus(${l.id},'lost')">Nahi Hua</button>
+      </div>
+    </article>`;
+  }).join(''):'<div class="empty">Abhi koi enquiry nahi hai.<br>Upar form se pehli enquiry daalo, ya Sample dekho.</div>';
+}
+window.copyText=id=>{const l=leads.find(x=>x.id===id);navigator.clipboard.writeText(messageFor(l)).then(()=>alert('Message copy ho gaya. WhatsApp me paste karo.'))};
+window.advance=id=>{const l=leads.find(x=>x.id===id);if(l.stage===1){l.stage=3;l.nextDue=addDays(today(),2).toISOString()}else if(l.stage===3){l.stage=7;l.nextDue=addDays(today(),4).toISOString()}else{l.status='lost'}save()};
+window.setStatus=(id,st)=>{leads.find(x=>x.id===id).status=st;save()};
+window.removeLead=id=>{if(confirm('Ye enquiry delete kar dein?')){leads=leads.filter(x=>x.id!==id);save()}};
+$('addForm').onsubmit=e=>{
+  e.preventDefault();
+  if(leads.length>=DEMO_LIMIT){alert('Demo limit poori ho gayi (5 enquiry). Full version ₹499 one-time me unlimited milega.');return}
+  leads.unshift({id:Date.now(),name:$('fName').value.trim(),phone:$('fPhone').value.trim(),need:$('fNeed').value.trim(),type:$('fType').value,quote:$('fQuote').value,note:$('fNote').value.trim(),stage:1,status:'open',created:Date.now(),nextDue:addDays(today(),1).toISOString()});
+  e.target.reset();save();alert('Enquiry save ho gayi. Kal Day 1 follow-up list me aayegi.');
+};
+$('sampleBtn').onclick=()=>{
+  if(leads.length>=DEMO_LIMIT){alert('Demo limit poori hai.');return}
+  leads.unshift({id:Date.now(),name:'Rahul Sharma',phone:'9876543210',need:'Class 10 Maths admission',type:'Coaching / Tuition',quote:5000,note:'Shaam ko baat karna hai',stage:1,status:'open',created:Date.now(),nextDue:today().toISOString()});
+  save();
+};
+['search','filter','sort'].forEach(id=>$(id).addEventListener('input',render));
+function quoteCalc(){
+  const p=+$('qPrice').value||0,d=+$('qDisc').value||0,a=+$('qAdv').value||0;
+  const final=Math.round(p*(1-d/100)),adv=Math.round(final*a/100);
+  $('quoteOut').textContent=`Hi ji, aapke kaam ka final price ₹${final.toLocaleString('en-IN')} rahega (asli ₹${p.toLocaleString('en-IN')}, ${d}% discount ke baad).\nShuruaat ke liye advance ₹${adv.toLocaleString('en-IN')}, baaki kaam poora hone par.\nKoi sawal ho to bataiye. Dhanyavaad.`;
+}
+['qPrice','qDisc','qAdv'].forEach(id=>$(id).addEventListener('input',quoteCalc));quoteCalc();
+$('copyQuote').onclick=()=>navigator.clipboard.writeText($('quoteOut').textContent).then(()=>alert('Quote copy ho gaya.'));
+$('exportBtn').onclick=()=>{
+  const blob=new Blob([JSON.stringify(leads,null,2)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='followupsaathi-backup.json';a.click();
+};
+$('importBtn').onclick=()=>$('importFile').click();
+$('importFile').onchange=e=>{
+  const file=e.target.files[0];if(!file)return;
+  file.text().then(t=>{const data=JSON.parse(t);if(Array.isArray(data)){leads=data;save();alert('Backup wapas aa gaya.')}else alert('Ye sahi backup file nahi hai.')}).catch(()=>alert('Backup file padh nahi paya.'));
+};
+$('unlockBtn').onclick=()=>alert('Full version: ₹499 one-time (tool) / ₹999 (tool + book bundle). Kharidne ke liye AI 10X Business se sampark karein: ai10xbusiness@gmail.com');
+const TEMPLATES=[
+['Pehla Reply','Hi ji, enquiry ke liye dhanyavaad. Aapko kya chahiye, thoda bataiye, main sahi jaankari aur price bhej deta hoon.'],
+['Price Bhejna','Hi ji, iska price ₹____ hai. Isme ____ shamil hai. Agar aap chahein to main aapke liye slot rok deta hoon.'],
+['Day 1 Follow-Up','Hi ji, kal aapne enquiry ki thi. Koi sawal ho to bataiye, main madad kar deta hoon.'],
+['Day 3 Follow-Up','Hi ji, bas yaad dila raha tha. Seat/slot seemit hai, aap chahein to main rok deta hoon.'],
+['Day 7 Aakhri Message','Hi ji, aakhri baar pooch raha hoon. Abhi nahi chahiye to koi baat nahi, jab zaroorat ho tab message kar dijiyega. Dhanyavaad.'],
+['Payment Yaad Dilana','Hi ji, aapka payment ₹____ baki hai. Aaj bhej dein to kaam bina ruke chalta rahega. Dhanyavaad.'],
+['Review Maangna','Hi ji, aapko hamara kaam achha laga ho to ek chhota sa review de dijiye, isse dusre graahakon ko madad milegi. Dhanyavaad.']
+];
+$('templates').innerHTML=TEMPLATES.map((t,i)=>`<div class="template"><b>${t[0]}</b><div class="msg" style="margin:8px 0">${esc(t[1])}</div><button class="btn btn2" style="margin:0" onclick="navigator.clipboard.writeText(TEMPLATES[${i}][1]).then(()=>alert('Template copy ho gaya.'))">Copy Karo</button></div>`).join('');
+render();
+</script>
+</body>
+</html>
